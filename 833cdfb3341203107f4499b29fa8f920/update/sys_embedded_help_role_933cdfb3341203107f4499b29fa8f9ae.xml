@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>10</order>
+        <role display_value="x_snc_eventtracker.admin" name="x_snc_eventtracker.admin">9f3cdfb3341203107f4499b29fa8f9ac</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-01 17:13:01</sys_created_on>
+        <sys_id>933cdfb3341203107f4499b29fa8f9ae</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>9f3cdfb3341203107f4499b29fa8f9ac</sys_name>
+        <sys_package display_value="eventTracker" source="x_snc_eventtracker">833cdfb3341203107f4499b29fa8f920</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="eventTracker">833cdfb3341203107f4499b29fa8f920</sys_scope>
+        <sys_update_name>sys_embedded_help_role_933cdfb3341203107f4499b29fa8f9ae</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-01 17:13:01</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>
